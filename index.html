@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Care Jakarta — Premium Garment Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════════ -->
+  <nav class="navbar">
+    <img src="asset/Logo.png" alt="Urban Care Jakarta" class="navbar__logo" />
+    <a href="#daftar" class="btn btn--outline btn--sm">Berlangganan Sekarang</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO / ATF
+  ════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <span class="label">Premium Garment Care · Jakarta</span>
+      <h1 class="hero__headline">
+        Pakaian Sempurna,<br />
+        <em>Setiap Hari Kerja.</em>
+      </h1>
+      <p class="hero__sub">
+        Layanan laundry premium khusus wanita karir Jakarta. Kami merawat koleksi sutra, batik tulis, dan blazer korporat Anda — sehingga Anda bisa fokus pada hal yang lebih penting.
+      </p>
+
+      <!-- FORM ATF -->
+      <div class="hero__form-card" id="daftar">
+        <p class="form-card__eyebrow">Daftar Sekarang — Gratis</p>
+        <h2 class="form-card__title">Mulai Langganan Urban Care</h2>
+        <p class="form-card__desc">Isi form di bawah dan tim concierge kami akan menghubungi Anda dalam 1×24 jam.</p>
+        <form class="form" id="registrationForm" novalidate>
+          <div class="form__group">
+            <label for="nama" class="form__label">Nama Lengkap</label>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              class="form__input"
+              placeholder="Contoh: Anindita Maharani"
+              autocomplete="name"
+              required
+            />
+            <span class="form__error" id="namaError">Nama tidak boleh kosong.</span>
+          </div>
+          <div class="form__group">
+            <label for="instagram" class="form__label">Akun Instagram</label>
+            <div class="form__input-wrapper">
+              <span class="form__prefix">@</span>
+              <input
+                type="text"
+                id="instagram"
+                name="instagram"
+                class="form__input form__input--prefixed"
+                placeholder="username_instagram"
+                autocomplete="off"
+                required
+              />
+            </div>
+            <span class="form__error" id="instagramError">Akun Instagram tidak boleh kosong.</span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            Berlangganan Sekarang
+            <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
+          </button>
+        </form>
+        <!-- Success state -->
+        <div class="form__success" id="formSuccess" hidden>
+          <div class="form__success-icon">🪷</div>
+          <h3>Terima kasih!</h3>
+          <p>Kami akan segera menghubungi Anda via WhatsApp atau Instagram dalam 1×24 jam.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Branding visual -->
+    <div class="hero__visual">
+      <img src="asset/Branding.png" alt="Urban Care Branding" class="hero__visual-img" />
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TRUST BAR
+  ════════════════════════════════════════════ -->
+  <div class="trust-bar">
+    <div class="trust-bar__inner">
+      <div class="trust-item">
+        <span class="trust-item__icon">🛡️</span>
+        <span>Asuransi Pakaian Desainer</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-item__icon">⚡</span>
+        <span>Garansi Ekspres 12 Jam</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-item__icon">🏍️</span>
+        <span>Antar-Jemput ke Apartemen & Kantor</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-item__icon">🌿</span>
+        <span>1 Mesin, 1 Pelanggan</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       LAYANAN
+  ════════════════════════════════════════════ -->
+  <section class="services" id="layanan">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Portofolio Layanan</span>
+        <h2 class="section-title">Setiap Pakaian Mendapat<br /><em>Perawatan yang Tepat</em></h2>
+        <p class="section-desc">Empat layanan spesialis yang dirancang untuk rotasi pakaian kerja dan koleksi premium Anda.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-card">
+          <div class="service-card__img-wrap">
+            <img src="asset/The Executive Press.jpg" alt="The Executive Press" class="service-card__img" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__name">The Executive Press</h3>
+            <p class="service-card__desc">Dry cleaning premium dengan <em>spotting</em> noda manual dan setrika uap vertikal. Siluet blazer dan jas Anda tetap tegas dan profesional.</p>
+            <div class="service-card__tags">
+              <span class="tag">Blazer Korporat</span>
+              <span class="tag">Setelan Jas</span>
+              <span class="tag">Gaun Formal</span>
+            </div>
+            <p class="service-card__price">Rp 65.000 – 110.000 <span>/ helai</span></p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__img-wrap">
+            <img src="asset/Silk & Hijab Care.png" alt="The Lotus Silk & Hijab" class="service-card__img" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__name">The Lotus Silk & Hijab</h3>
+            <p class="service-card__desc"><em>Hand-wash</em> dengan putaran RPM ultra-rendah dan detergen cair pH netral. Menjaga kehalusan serat sutra dan satin koleksi premium Anda.</p>
+            <div class="service-card__tags">
+              <span class="tag">Hijab Sutra/Satin</span>
+              <span class="tag">Buttonscarves</span>
+              <span class="tag">Blus Sutra</span>
+            </div>
+            <p class="service-card__price">Rp 45.000 <span>/ helai</span></p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__img-wrap">
+            <img src="asset/heritagecare.jpg" alt="The Heritage Care" class="service-card__img" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__name">The Heritage Care</h3>
+            <p class="service-card__desc">Teknik pencucian khusus dengan ekstrak biji lerak alami untuk mengunci warna dan menjaga kekuatan serat tenun dan batik tulis Anda.</p>
+            <div class="service-card__tags">
+              <span class="tag">Batik Tulis Premium</span>
+              <span class="tag">Kain Tenun</span>
+              <span class="tag">Kebaya Payet</span>
+            </div>
+            <p class="service-card__price">Rp 90.000 <span>/ helai</span></p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__img-wrap">
+            <img src="asset/Daily Corporate Kiloan.jpg" alt="Urban Daily Kiloan" class="service-card__img" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__name">Urban Daily Kiloan</h3>
+            <p class="service-card__desc">Layanan kiloan higienis dengan teknologi <em>water softener</em>. Pakaian kasual harian Anda bersih sempurna tanpa risiko kusam.</p>
+            <div class="service-card__tags">
+              <span class="tag">Pakaian Kasual</span>
+              <span class="tag">Smart-Casual</span>
+              <span class="tag">Kemeja Harian</span>
+            </div>
+            <p class="service-card__price">Rp 22.000 <span>/ kg (min. 3 kg)</span></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PAKET LANGGANAN
+  ════════════════════════════════════════════ -->
+  <section class="plans" id="paket">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Paket Berlangganan</span>
+        <h2 class="section-title">Pilih Paket yang<br /><em>Sesuai Rutinitas Anda</em></h2>
+      </div>
+
+      <div class="plans__grid">
+
+        <div class="plan-card">
+          <div class="plan-card__header">
+            <h3 class="plan-card__name">Urban Executive Club</h3>
+            <div class="plan-card__price">
+              <span class="plan-card__amount">Rp 600.000</span>
+              <span class="plan-card__period">/ bulan</span>
+            </div>
+          </div>
+          <ul class="plan-card__features">
+            <li><span class="check">✓</span> 15 helai pakaian kerja gantung (Blazer / Blus)</li>
+            <li><span class="check">✓</span> 10 kg Urban Daily Kiloan</li>
+            <li><span class="check">✓</span> Bebas biaya antar-jemput 4× sebulan</li>
+            <li><span class="check">✓</span> Prioritas slot penjemputan via WhatsApp</li>
+          </ul>
+          <a href="#daftar" class="btn btn--outline btn--full">Daftar Sekarang</a>
+        </div>
+
+        <div class="plan-card plan-card--featured">
+          <div class="plan-card__badge">Paling Populer</div>
+          <div class="plan-card__header">
+            <h3 class="plan-card__name">The Lotus Elite</h3>
+            <div class="plan-card__price">
+              <span class="plan-card__amount">Rp 1.300.000</span>
+              <span class="plan-card__period">/ bulan</span>
+            </div>
+          </div>
+          <ul class="plan-card__features">
+            <li><span class="check">✓</span> 35 helai pakaian premium (Batik / Sutra / Blazer)</li>
+            <li><span class="check">✓</span> 20 kg Urban Daily Kiloan</li>
+            <li><span class="check">✓</span> Antar-jemput tanpa batas</li>
+            <li><span class="check">✓</span> Garansi pengerjaan ekspres 12 jam</li>
+            <li><span class="check">✓</span> Asuransi penuh untuk pakaian desainer</li>
+          </ul>
+          <a href="#daftar" class="btn btn--primary btn--full">Daftar Sekarang</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       THE EXPERIENCE
+  ════════════════════════════════════════════ -->
+  <section class="experience" id="pengalaman">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">The Unboxing Experience</span>
+        <h2 class="section-title">Detail yang Membuat<br /><em>Perbedaan Nyata</em></h2>
+      </div>
+
+      <div class="experience__grid">
+        <div class="exp-item">
+          <div class="exp-item__icon">👗</div>
+          <h4>Garment Bag Premium</h4>
+          <p>Pakaian formal dikirim dengan hanger kayu dan <em>garment bag</em> semi-matte berlogo Champagne Gold. Siap masuk lemari, langsung pakai.</p>
+        </div>
+        <div class="exp-item">
+          <div class="exp-item__icon">📦</div>
+          <h4>Hotel-Fold Packaging</h4>
+          <p>Pakaian harian dilipat dengan metode <em>hotel-fold</em>, dibungkus <em>wrapping tissue</em>, dan disegel stiker logo — dalam boks karton ramah lingkungan.</p>
+        </div>
+        <div class="exp-item">
+          <div class="exp-item__icon">🌸</div>
+          <h4>Signature Scent</h4>
+          <p>Setiap kiriman diwangikan dengan aromaterapi <em>White Tea & Lotus Blossom</em>. Membuka kemasan terasa seperti baru keluar dari spa.</p>
+        </div>
+        <div class="exp-item">
+          <div class="exp-item__icon">🏍️</div>
+          <h4>The Urban Valet</h4>
+          <p>Kurir berseragam <em>polo shirt Deep Teal</em> rapi, dengan <em>delivery box</em> berkompartemen gantung kedap air — pakaian aman meski di tengah kemacetan Jakarta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FINAL CTA
+  ════════════════════════════════════════════ -->
+  <section class="final-cta">
+    <div class="container final-cta__inner">
+      <h2 class="final-cta__title">Siap Mendelegasikan<br /><em>Urusan Pakaian Anda?</em></h2>
+      <p class="final-cta__sub">Bergabunglah dengan wanita karir Jakarta yang sudah mempercayakan koleksi premium mereka kepada Urban Care.</p>
+      <a href="#daftar" class="btn btn--primary btn--lg">Berlangganan Sekarang</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img src="asset/Logo.png" alt="Urban Care Jakarta" class="footer__logo" />
+      <p class="footer__tagline"><em>Premium Garment Care for the Modern Woman</em></p>
+      <p class="footer__copy">© 2025 Urban Care Jakarta. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
